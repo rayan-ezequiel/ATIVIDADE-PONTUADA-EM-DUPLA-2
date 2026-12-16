@@ -36,7 +36,6 @@ body {
     background-attachment: fixed;
 }
 
-/* ===== Cabeçalho ===== */
 .cabecalho {
     position: sticky;
     top: 0;
