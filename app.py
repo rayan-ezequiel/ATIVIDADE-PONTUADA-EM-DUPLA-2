@@ -10,3 +10,18 @@ def atualizar_data():
 @app.route('/')
 def index():
     return render_template('index.html')
+@app.route('/sobre')
+def contato():
+    return render_template('index.html')
+@app.route('/servicos')
+def contato():
+    return render_template('servicos.html')
+@app.route('/contato')
+def contato():
+    return render_template('index.html')
+@app.route('/equipe')
+def equipe():
+    return render_template('equipe.html')
+@app.route('/portfolio')
+def portfolio():
+    return render_template('portfolio.html')
